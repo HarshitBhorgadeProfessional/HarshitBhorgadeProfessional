@@ -1,73 +1,114 @@
-<h1 align="center">Hi 👋, I'm Harshit Bhorgade</h1>
-<h3 align="center">Full Stack Developer | AI Enthusiast | B.Tech CSE Student</h3>
+<h1 align="center">
+  Hi 👋, I'm Harshit Bhorgade
+</h1>
+
+<h3 align="center">
+ Full Stack Developer • AI Enthusiast • B.Tech CSE
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=Full+Stack+Developer;React+Developer;AI+%26+ML+Enthusiast;Open+Source+Learner&center=true&width=500&height=45">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;React+%2B+Node.js+Developer;AI+%26+Machine+Learning+Enthusiast;Building+Real+World+Projects" />
 </p>
 
 ---
 
-## 🚀 About Me
+<p align="center">
 
-- 🎓 B.Tech CSE Student
-- 💻 Passionate about Web Development & AI
-- 🌱 Currently learning Machine Learning & Deep Learning
-- ⚡ Love building real-world projects
-- 📫 Reach me at: yourmail@gmail.com
+<img src="https://img.shields.io/github/followers/HarshitBhorgade?style=for-the-badge&color=blue" />
+
+<img src="https://img.shields.io/github/stars/HarshitBhorgade?style=for-the-badge&color=yellow" />
+
+<img src="https://komarev.com/ghpvc/?username=HarshitBhorgade&style=for-the-badge&color=brightgreen" />
+
+</p>
 
 ---
 
-## 🌐 Connect With Me
+# 💫 About Me
 
-<p align="left">
-<a href="https://linkedin.com/in/yourprofile" target="blank">
-<img align="center" src="https://skillicons.dev/icons?i=linkedin" height="40" />
+- 🎓 B.Tech Computer Science Engineering Student
+- 💻 Passionate Full Stack Developer
+- 🤖 Exploring AI & Machine Learning
+- 🚀 Building scalable and impactful applications
+- 🌱 Currently learning Advanced MERN & Deep Learning
+
+📫 Email: **bhorgadeharshit@gmail.com**
+
+---
+
+# 🌐 Connect With Me
+
+<p align="center">
+
+<a href="mailto:bhorgadeharshit@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" />
 </a>
 
-<a href="https://github.com/yourusername" target="blank">
-<img align="center" src="https://skillicons.dev/icons?i=github" height="40" />
+<a href="https://github.com/HarshitBhorgade">
+<img src="https://skillicons.dev/icons?i=github" />
 </a>
+
+<a href="#">
+<img src="https://skillicons.dev/icons?i=linkedin" />
+</a>
+
 </p>
 
 ---
 
-## 💻 Tech Stack
+# 💻 Tech Stack
 
 <p align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,python,java,cpp,mysql,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,python,java,cpp,mysql,git,github,vscode,firebase,tailwind" />
 
 </p>
 
 ---
 
-## 📊 GitHub Stats
+# 📊 GitHub Analytics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight" height="180em"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight" height="180em"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=HarshitBhorgade&show_icons=true&theme=tokyonight&hide_border=true&border_radius=15" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HarshitBhorgade&layout=compact&theme=tokyonight&hide_border=true&border_radius=15" />
+
 </p>
 
 ---
 
-## 🔥 GitHub Streak
+# 🔥 GitHub Streak
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=tokyonight" />
+
+<img src="https://streak-stats.demolab.com?user=HarshitBhorgade&theme=tokyonight&hide_border=true&border_radius=15" />
+
 </p>
 
 ---
 
-## 🐍 Contribution Snake
+# 📈 Contribution Graph
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=HarshitBhorgade&theme=tokyo-night&hide_border=true&radius=16" />
+
 </p>
 
 ---
 
-## 🚀 Featured Projects
+# 🐍 Contribution Snake
+
+<p align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
+
+</p>
+
+---
+
+# 🚀 Featured Projects
 
 ### 🔹 TaskNova
 Team collaboration and productivity management platform.
@@ -81,5 +122,7 @@ Real-time human face recognition and identification software.
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yourusername&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,100:6A00FF&height=120&section=footer"/>
+
 </p>
